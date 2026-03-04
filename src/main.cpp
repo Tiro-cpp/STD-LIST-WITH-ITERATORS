@@ -158,7 +158,7 @@ int main() {
         expect_eq(L, expected, "erase range");
         cout << "ok\n";
     }
-
+  
     // ---------- unique ----------
     {
         cout << "[unique] ";
